@@ -12,7 +12,7 @@ public class Main {
         double summa = luku1 + luku2;
         double jako = luku1 / luku2;
 
-        System.out.println("Hei olen Tulostin-ohjelma");
+        System.out.println("Tervetuloa käyttämään tulostinohjelmaani!");
         System.out.println("Ohjelman tekijä: " + tekija);
         System.out.println("Ohjelman nimi: " + ohjelma);
 
